@@ -7,8 +7,8 @@ Twenty waves. One table. No mercy.
 
 ## [▶ Play it in your browser](https://cyberdogpro.github.io/broc-and-load-game/) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
 
-Free. The browser version needs nothing installed: open the link on a computer and press START.
-This is version 0.8, the Holiday Special.
+Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
+and press START. This is version 0.9, the Holiday Special.
 
 ## The idea
 
@@ -83,18 +83,26 @@ waits on wave 20. On the hottest setting, two of them.
 
 ## Controls
 
-| | Keyboard | Gamepad |
-|---|---|---|
-| Move | WASD or the arrow keys | Left stick or d-pad |
-| Attack | Your weapons do that | Your weapons do that |
-| Choose | The mouse, or Space / Enter | A |
-| Pause | Esc | Start |
+| | Keyboard | Gamepad | Touch screen |
+|---|---|---|---|
+| Move | WASD or the arrow keys | Left stick or d-pad | Put a thumb down anywhere and drag it |
+| Attack | Your weapons do that | Your weapons do that | Your weapons do that |
+| Choose | The mouse, or Space / Enter | A | Tap |
+| Pause | Esc | Start | The II button |
+
+<p>
+  <img src="images/touch.jpg" width="49%" alt="On a phone: a thumb stick appears where the thumb comes down, and the pause button sits in the corner">
+  <img src="images/touch-market.jpg" width="49%" alt="The market on a phone: the four offers shown large, with the seeds and NEXT WAVE along the top">
+</p>
+
+On a phone the menus are shown large, starting on the part that matters, and you drag them to see
+the rest. The button that takes you onward is always in reach.
 
 ## Playing together
 
 Up to four heroes share one screen, in the browser too. One takes WASD, one the arrow keys, and the
 rest plug in gamepads (press A on one to join). Every seed picked up pays all of you, you take turns at
-the market, and anyone who goes down is back for the next wave.
+the market, and anyone who goes down is back for the next wave. By touch it is a game for one.
 
 ## How hot?
 
@@ -110,8 +118,8 @@ screen switches between them. The rules are the same.
 
 ## Getting it
 
-- **In a browser:** [open the game](https://cyberdogpro.github.io/broc-and-load-game/) on a computer.
-  It is about 7 MB and starts in a few seconds. It needs a keyboard or a gamepad, so it is not for phones yet.
+- **In a browser:** [open the game](https://cyberdogpro.github.io/broc-and-load-game/) on a computer,
+  a phone or a tablet. It is about 7 MB and starts in a few seconds. Hold a phone sideways.
 - **On Windows:** [download the zip](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
   (about 37 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
   as it does for any new program it has not seen before: choose **More info**, then **Run anyway**.
@@ -130,7 +138,7 @@ What you unlock is remembered on your own computer, separately for the browser a
 ## It is an early version
 
 - Gamepads are in, but no real one has been plugged in yet. If yours misbehaves, that is why.
-- No touch controls, so no phones or tablets for now.
+- Touch controls are new. They were tested with a pretend phone, not yet on a real one.
 - The balance has been tuned by bots more than by people. Mild should be welcoming and Spicy should not.
 
 ## Inspired by Brotato
