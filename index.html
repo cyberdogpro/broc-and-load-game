@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Broc &amp; Load</title>
+    <meta name="description" content="Fresh food against junk food. A free arena survival game for one to four players: twenty waves, one table. Nothing to install, it runs in your browser.">
+    <meta name="theme-color" content="#1b1310">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <!-- The card that chat apps (Discord and the like) show when someone pastes the game's link.
+         They want full addresses, so these name the public page: change them if the game moves. -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Broc &amp; Load">
+    <meta property="og:title" content="Broc &amp; Load: fresh food against junk food">
+    <meta property="og:description" content="Free, and nothing to install: an arena survival game for one to four players that runs in your browser. Twenty waves. One table. No mercy.">
+    <meta property="og:url" content="https://cyberdogpro.github.io/broc-and-load-game/">
+    <meta property="og:image" content="https://cyberdogpro.github.io/broc-and-load-game/preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The title screen of Broc and Load: a broccoli and other fresh food stand on a wooden table, three junk food bosses loom above the title">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://cyberdogpro.github.io/broc-and-load-game/preview.jpg">
+    <!-- A game for friends who have the link: ask search engines to leave the page out of their results. -->
+    <meta name="robots" content="noindex">
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1310; position: fixed; left: 0; top: 0; right: 0; bottom: 0;
+                   overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
+      #unity-canvas { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: block; outline: none; background: #1b1310; }
+      .cover { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center;
+               justify-content: center; text-align: center; color: #ece5d6; font-family: "Segoe UI", Verdana, Arial, sans-serif; }
+      #loading-title { font-size: 9vh; font-weight: 700; letter-spacing: 0.06em; }
+      #loading-title span { color: #6bb04f; }
+      #loading-track { width: 38vh; height: 0.8vh; margin-top: 3vh; border-radius: 1vh; background: rgba(255, 255, 255, 0.12); }
+      #loading-bar { width: 0%; height: 100%; border-radius: 1vh; background: #6bb04f; }
+      #loading-note { margin-top: 2.4vh; font-size: 2.2vh; color: #a79c8c; }
+      #loading-keys { margin-top: 5vh; font-size: 2vh; line-height: 1.6; color: #7f7568; }
+      /* The game is played with keys or a gamepad. A phone or tablet is told so before it loads anything. */
+      #no-keys { display: none; background: #1b1310; z-index: 10; padding: 0 8vw; box-sizing: border-box; }
+      #no-keys-title { font-size: 6vmin; font-weight: 700; }
+      #no-keys-note { margin-top: 3vmin; font-size: 3.6vmin; line-height: 1.5; color: #a79c8c; }
+      #no-keys-go { margin-top: 6vmin; padding: 2.4vmin 5vmin; font: inherit; font-size: 3.4vmin; color: #ece5d6; background: #2c211c;
+                    border: 1px solid #5a4a3e; border-radius: 1.2vmin; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="loading" class="cover">
+      <div id="loading-title"><span>BROC</span> &amp; LOAD</div>
+      <div id="loading-track"><div id="loading-bar"></div></div>
+      <div id="loading-note">Loading the game ...</div>
+      <div id="loading-keys">Move with WASD or the arrow keys. Your weapons fire by themselves.<br>Esc pauses. Up to four can play on one screen, with gamepads.</div>
+    </div>
+    <div id="no-keys" class="cover">
+      <div id="no-keys-title">This one needs a keyboard</div>
+      <div id="no-keys-note">Broc &amp; Load is played with keys or a gamepad, so it does not work by touch yet. Open this link on a computer.</div>
+      <button id="no-keys-go" type="button">I have a gamepad or keyboard: start anyway</button>
+    </div>
+    <script src="Build/BrocAndLoad-Web.loader.js"></script>
+    <script>
+      // The part of the page's address after "?" becomes the game's command-line flags:
+      // "?mute" is "-mute", and "?brocSelfTest=web" is "-brocSelfTest web".
+      var flags = [];
+      var asked = new URLSearchParams(window.location.search);
+      asked.forEach(function (value, key) {
+        flags.push("-" + key);
+        if (value !== "") {
+          flags.push(value);
+        }
+      });
+
+      // A phone or tablet. (An iPad says it is a Mac, but a Mac has no touch screen.)
+      var phone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
+                  (/Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+
+      var canvas = document.querySelector("#unity-canvas");
+      var loading = document.querySelector("#loading");
+      var bar = document.querySelector("#loading-bar");
+      var note = document.querySelector("#loading-note");
+
+      var settings = {
+        arguments: flags,
+        dataUrl: "Build/BrocAndLoad-Web.data.unityweb",
+        frameworkUrl: "Build/BrocAndLoad-Web.framework.js.unityweb",
+        codeUrl: "Build/BrocAndLoad-Web.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "Broc and Load",
+        productName: "Broc _ Load",
+        productVersion: "0.8"
+      };
+
+      // A phone's screen has two or three times as many dots each way as the page says. One and a half
+      // per page dot is plenty there.
+      if (phone) {
+        settings.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+      }
+
+      // Unity 6000.7 uses a new browser feature where the browser has it (pausing WebAssembly, "JSPI"),
+      // and in that mode a finger on the screen raises "SuspendError: trying to suspend without
+      // WebAssembly.promising" and Unity's error box. Unity has a second way of working for browsers
+      // without the feature, so on a device with a touch screen the feature is hidden from Unity before
+      // it starts. "?jspi=on" or "?jspi=off" at the end of the address forces one or the other.
+      var pausing = asked.get("jspi");
+      if (pausing === "off" || (pausing !== "on" && navigator.maxTouchPoints > 0)) {
+        WebAssembly.promising = undefined;
+        WebAssembly.Suspending = undefined;
+      }
+
+      // The right mouse button is not used by the game; the browser's menu would only get in the way.
+      window.addEventListener("contextmenu", function (opened) { opened.preventDefault(); });
+
+      function start() {
+        createUnityInstance(canvas, settings, function (progress) {
+          bar.style.width = Math.round(progress * 100) + "%";
+        }).then(function (game) {
+          loading.style.display = "none";
+          // So the keys work without clicking on the game first.
+          canvas.focus();
+          window.addEventListener("click", function () { canvas.focus(); });
+        }).catch(function (problem) {
+          note.textContent = "The game could not start: " + problem;
+          note.style.color = "#e7b03a";
+        });
+      }
+
+      if (phone) {
+        var noKeys = document.querySelector("#no-keys");
+        noKeys.style.display = "flex";
+        document.querySelector("#no-keys-go").addEventListener("click", function () {
+          noKeys.style.display = "none";
+          start();
+        });
+      } else {
+        start();
+      }
+    </script>
+  </body>
+</html>
