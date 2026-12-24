@@ -133,7 +133,7 @@ What you unlock is remembered on your own computer, separately for the browser a
 - No touch controls, so no phones or tablets for now.
 - The balance has been tuned by bots more than by people. Mild should be welcoming and Spicy should not.
 
-## Thanks
+## Inspired by Brotato
 
-Broc & Load began as a love letter to Brotato, and the bones underneath (the stats, the shop between
-waves, the twenty waves) follow that kind of game. Everything on the table is our own.
+Broc & Load was inspired by Brotato, a game we love. It uses none of Brotato's code, art or sound:
+every line of code, every picture and every sound here was made for this game.
