@@ -1,6 +1,6 @@
 # Broc & Load
 
-**Fresh food against junk food.** A top-down arena survival game for one to four players on one screen.
+**Fresh food against junk food.** A top-down arena survival game for one to four players, on one screen or online.
 Twenty waves. One table. No mercy.
 
 [![Eleven seconds of the game: a bowl of ramen runs rings round a table full of holiday junk food, King Durian arrives with his title card, and a checked cloth wipes the table clean](images/clip.gif)](https://cyberdogpro.github.io/broc-and-load-game/)
@@ -8,7 +8,7 @@ Twenty waves. One table. No mercy.
 ## [▶ Play it in your browser](https://cyberdogpro.github.io/broc-and-load-game/) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
 
 Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
-and press START. This is version 0.11, the Holiday Special.
+and press START. This is version 0.12, the Holiday Special.
 
 ![The title screen: the game's name in painted letters with snow on them, twenty-one fresh heroes on a wooden table, three junk food bosses above](images/title.jpg)
 
@@ -150,7 +150,23 @@ the rest. The button that takes you onward is always in reach.
 Up to four heroes share one screen, in the browser too. One takes WASD, one the arrow keys, and the
 rest plug in gamepads (press A on one to join). Every seed picked up pays all of you, you take turns at
 the market, and anyone who goes down is back for the next wave. At the market you can hand a weapon
-or a food to a teammate who needs it more. By touch it is a game for one.
+or a food to a teammate who needs it more. By touch, one screen is a game for one.
+
+**Or play online.** Choose ONLINE on the title screen. One of you opens a table and is given a short
+join code; the others type it in, wherever they are. Up to four heroes, one on each computer or phone,
+and the browser version and the Windows version can sit at the same table. Everybody moves their own
+hero on their own screen, and between waves everybody visits the market at the same time: the next
+wave starts when all are done. A link to the game that ends in `?join=` and the code sits a friend
+down by itself.
+
+![The PLAY ONLINE screen: open a table with a join code or on your own network, or sit down at one by typing its code](images/online.jpg)
+
+On Windows a table can also be opened on your own network only, with no internet: the others type the
+host PC's address. Everybody at a table needs the same version of the game.
+
+Join codes come from Unity's Relay service. The game talks to it only when you choose ONLINE, and it
+signs in without a name: no account and no e-mail, only a made-up player number that Unity hands out
+and your device remembers.
 
 ## How hot?
 
@@ -167,9 +183,9 @@ screen switches between them. The rules are the same.
 ## Getting it
 
 - **In a browser:** [open the game](https://cyberdogpro.github.io/broc-and-load-game/) on a computer,
-  a phone or a tablet. It is about 34 MB, most of it music. Hold a phone sideways.
+  a phone or a tablet. It is about 39 MB, most of it music. Hold a phone sideways.
 - **On Windows:** [download the zip](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
-  (about 63 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
+  (about 65 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
   as it does for any new program it has not seen before: choose **More info**, then **Run anyway**.
 
 What you unlock is remembered on your own computer, separately for the browser and the Windows version.
@@ -182,12 +198,20 @@ What you unlock is remembered on your own computer, separately for the browser a
   two typefaces are Lilita One and Barlow, under the SIL Open Font License.
 - **The difficulty is measured, not guessed.** After each round of changes, bots play close to ninety
   full runs across every heat, alone and in co-op, and the numbers decide what gets tuned.
+- **Online play is the host's game, mirrored.** Only the host runs the rules. Every picture it puts on
+  the table is painted again on the other screens, and anything that moves is sent as "here, heading
+  that way" and corrected only when it strays. A full table at its worst costs each guest about 9 KB
+  a second on average.
 - Made in Unity 6.
 
 ## It is an early version
 
 - Gamepads are in, but no real one has been plugged in yet. If yours misbehaves, that is why.
 - Touch controls are new. They were tested with a pretend phone, not yet on a real one.
+- Online play is new. It was tested with several copies of the game on one PC, through the join-code
+  service and over a line made slow and lossy on purpose, and not yet between real homes.
+- In a browser a join code has to be typed (pasting does not work yet), and whoever opens a table from
+  a browser has to keep the game's tab in front: a browser stops a tab it cannot see.
 - The balance has been tuned by bots more than by people. Mild should be welcoming and Spicy should not.
 
 ## Inspired by Brotato
