@@ -3,12 +3,14 @@
 **Fresh food against junk food.** A top-down arena survival game for one to four players on one screen.
 Twenty waves. One table. No mercy.
 
-[![The title screen: a broccoli and seven more fresh heroes stand on a wooden table, three junk food bosses loom above the title](images/title.jpg)](https://cyberdogpro.github.io/broc-and-load-game/)
+[![Eleven seconds of the game: a bowl of ramen runs rings round a table full of holiday junk food, King Durian arrives with his title card, and a checked cloth wipes the table clean](images/clip.gif)](https://cyberdogpro.github.io/broc-and-load-game/)
 
 ## [▶ Play it in your browser](https://cyberdogpro.github.io/broc-and-load-game/) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
 
 Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
-and press START. This is version 0.9, the Holiday Special.
+and press START. This is version 0.11, the Holiday Special.
+
+![The title screen: the game's name in painted letters with snow on them, twenty-one fresh heroes on a wooden table, three junk food bosses above](images/title.jpg)
 
 ## The idea
 
@@ -18,18 +20,24 @@ Your weapons fire by themselves, so your one job is to keep moving. The big atta
 floor before they land; what hits you is what you walked into. Live through a wave, spend your seeds
 at the market, and come back a little worse for the junk food. Wave 20 has a boss on it.
 
+Junk food bursts into pieces of itself when it goes, and the pieces stay. By the end of a wave the
+table is a mess. Then a cloth is drawn across it, and the market opens.
+
 ![Wave 7: a broccoli in a red headband, surrounded by gingerbread men](images/wave.jpg)
 
-Between waves you build a plate:
+Between waves you build a plate. Everything on sale has a label, set out like the one on the back of a jar:
 
-- **18 weapons** in seven food groups (Seed, Cutlery, Spicy, Garden and more). Carry several of one
-  group and the group pays you for it. Two of the same weapon combine into a better one.
-- **39 foods**, each a buff with a price. Rice Cake: faster hands, longer reach, less armor. "Tastes
+- **28 weapons** in seven food groups (Seed, Cutlery, Spicy, Garden and more). Carry several of one
+  group and the group pays you for it. Two of the same weapon combine into a better one. Some simply
+  hit. Others have a way about them: a Banana-rang that comes back, a Rolling Pin that shoves, a
+  Mortar and Pestle that drops on the furthest one from across the table.
+- **62 foods**, each a buff with a price. Rice Cake: faster hands, longer reach, less armor. "Tastes
   like packing foam." Some foods combine into something better than either.
 - A choice of four **servings** at every level-up (there are 16 kinds), and a Farm Box now and then.
 - Seeds are your money and your experience at once, so you have to go and get them.
+- Anything you no longer want can be sold back, weapon or food.
 
-![The Winter Market: four things to buy, the hero's weapons, a pantry of forty foods, and every stat down the side](images/market.jpg)
+![The Winter Market: four labels to choose from, the hero's weapons, a pantry of sixty foods, and every stat down the side](images/market.jpg)
 
 ## Who is at the table
 
@@ -38,13 +46,34 @@ Between waves you build a plate:
 | **Broccoli Ranger** | All-rounder | Nobody picks broccoli first. Their loss. |
 | **Avo-Sumo** | Heavyweight | Good fat. Bad attitude. |
 | **French Bean** | Knife man | He did not come here to be liked. |
-| **Heirloom Tom** | Gardener | He was organic before it had a name. |
+| **Aunt Rosemary** | Gardener | She grows things. Then they shoot. |
 | **Ghost Pepper** | Hard to hit | You felt something. That was him. |
 | **Angel Food Cake** | Blessed | Light as air. Holier than thou. |
 | **Granny Smith** | Slows the table down | An apple a day. She is not asking. |
 | **Artichoke Knight** | Armor is damage | All that armor around one soft heart. |
+| **Hard-Boiled** | Thick shell | He has seen things. Mostly the inside of a pot. |
+| **The Lady of Shallot** | They weep | She does not weep. Everyone else does. |
+| **Colonel Kernel** | Volleys | At ease. That was not a suggestion. |
+| **The Grapes of Wrath** | Angrier when hurt | Stomp on them. See what happens. |
+| **Father Thyme** | Slow starter | He has all the thyme in the world. You do not. |
+| **DJ Beet** | Drops the beet | He dropped it. They felt it. |
+| **Prickly Pear** | Do not touch | Hugs are declined. |
+| **Fresh Mint** | Makes a mint | He makes it. He keeps it. |
+| **The Ramen Ronin** | Spills | No master. No spoon. Mind the broth. |
+| **Kimchi the Elder** | Better with age | Months in a jar, underground. Came out stronger. |
+| **Big Dill** | Kind of a big dill | He knows. He has always known. |
+| **Kelp Wanted** | Drifter | Drifted in on the tide. Nobody asked where from. |
+| **The Phoenix Claw** | Gets back up | Steamed. Braised. Still standing. |
 
 Good and evil go by the name, not the nutrition label. Angel Food Cake is a hero. A Deviled Egg is not.
+
+Each of the last thirteen does one thing nobody else can. Hard-Boiled's shell takes the first hit of
+every wave. Junk food weeps just for standing near the Lady of Shallot. The Grapes of Wrath hit
+harder the more they are hurt, Father Thyme the longer a wave goes on. DJ Beet drops a shockwave
+every four seconds. Whatever touches the Prickly Pear regrets it. Fresh Mint is paid interest.
+The Ramen Ronin spills hot broth behind as she runs. Kimchi the Elder gets stronger with every wave
+survived. Nothing on the floor sticks to Big Dill. Whatever reaches Kelp Wanted is answered with a
+wave. And once a run, instead of going down, the Phoenix Claw rises again in a ring of fire.
 
 ![Who is at the table: Broccoli Ranger on WASD, Avo-Sumo on the arrow keys, Angel Food Cake on a gamepad](images/team.jpg)
 
@@ -59,9 +88,11 @@ distance and lobs marshmallows. And some that are harder to explain:
 - **Peppermint Swirl** drags you toward itself.
 - **Fortune Cookie** cracks open to a fortune. The fortune comes true.
 - **Sticky Toffee** sticks to you, slows you down, and leaves a patch behind for later.
+- **Rotten Tomato** is thrown in from somewhere past the edge of the table. Where it will land is marked first.
+- **Guava** swells, spits a fan of hard seeds, and falls in half when you finish it. Both halves keep coming.
 
-Then there are the big ones. Any of six mini-bosses can turn up on the way, and one of three bosses
-waits on wave 20. On the hottest setting, two of them.
+Then there are the big ones. Any of seven mini-bosses can turn up on the way, and one of three bosses
+waits on wave 20. On the hottest setting, two of them. Each one arrives with a title card.
 
 | | Who | What it does |
 |---|---|---|
@@ -71,15 +102,31 @@ waits on wave 20. On the hottest setting, two of them.
 | Mini-boss | **The Soda Jerk** | Moves in jerks, spits through its straw, bursts when it has been shaken enough |
 | Mini-boss | **The Meatball Sub** | Dives, pings the floor under you, and comes up through it |
 | Mini-boss | **The Sundae Driver** | Slow, wide lines across the table, dropping scoops |
+| Mini-boss | **King Durian** | Stamps and throws his spikes. Once his husk splits, the smell blows off him in a turning plume: stay upwind |
 | Boss | **The Deviled Egg** | Rolls and banks off the table edges, plants its pitchfork, ends up scrambled |
 | Boss | **Devil's Food Cake** | Pipes molten ganache that stays hot, and calls a Cake Walk: find a plate |
 | Boss | **The Sinnamon Roll** | Spirals in leaving icing, unrolls into a whip, lets out its seven sins |
 
-![The cast: eight heroes, and the nine big ones in their everyday and holiday looks](images/cast.jpg)
+![The cast: twenty-one heroes, and the big ones in their everyday and holiday looks](images/cast.jpg)
+
+![A title card across the screen: the Sinnamon Roll's picture, its name and its line, "Mind the icing."](images/card.jpg)
 
 ![The Deviled Egg has marked its roll down the middle of the table, and the hero is standing in it](images/deviled-egg.jpg)
 
 ![Two bosses at once on the hottest setting: Devil's Food Cake pipes crossing lines of ganache while the Sinnamon Roll unrolls](images/two-bosses.jpg)
+
+## After the last wave
+
+- **The bill.** Every run ends with an itemised bill: what each weapon did, what you took off the
+  table, what it cost you. One button saves it as a picture to send to somebody.
+- **Keep eating.** Win, and the run can go on past wave 20: harder every wave, a boss every fifth,
+  until nobody is standing.
+- **Today's special.** One run a day that is the same for everybody: the same hero, the same weapon,
+  the same market. Compare bills.
+- **The cookbook.** Everything you have met, with its picture and its line. What you have not met
+  is a shadow.
+
+![The end of a run: the verdict on the left, the itemised bill on the right](images/bill.jpg)
 
 ## Controls
 
@@ -102,7 +149,8 @@ the rest. The button that takes you onward is always in reach.
 
 Up to four heroes share one screen, in the browser too. One takes WASD, one the arrow keys, and the
 rest plug in gamepads (press A on one to join). Every seed picked up pays all of you, you take turns at
-the market, and anyone who goes down is back for the next wave. By touch it is a game for one.
+the market, and anyone who goes down is back for the next wave. At the market you can hand a weapon
+or a food to a teammate who needs it more. By touch it is a game for one.
 
 ## How hot?
 
@@ -119,18 +167,19 @@ screen switches between them. The rules are the same.
 ## Getting it
 
 - **In a browser:** [open the game](https://cyberdogpro.github.io/broc-and-load-game/) on a computer,
-  a phone or a tablet. It is about 7 MB and starts in a few seconds. Hold a phone sideways.
+  a phone or a tablet. It is about 34 MB, most of it music. Hold a phone sideways.
 - **On Windows:** [download the zip](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
-  (about 37 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
+  (about 63 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
   as it does for any new program it has not seen before: choose **More info**, then **Run anyway**.
 
 What you unlock is remembered on your own computer, separately for the browser and the Windows version.
 
 ## Under the hood
 
-- **No picture files and no sound files.** Every character, food and icon is painted by code from
-  simple shapes when the game starts, and all 39 sound effects and the four pieces of music are worked
-  out from sine waves and hiss. That is why the whole browser game fits in 7 MB.
+- **No picture files.** Every character, food and icon, the title and the buttons are painted by
+  code from simple shapes when the game starts, and all 49 sound effects are worked out from sine
+  waves and hiss. The music is recorded: fourteen pieces by Joel Steudler, used under licence. The
+  two typefaces are Lilita One and Barlow, under the SIL Open Font License.
 - **The difficulty is measured, not guessed.** After each round of changes, bots play close to ninety
   full runs across every heat, alone and in co-op, and the numbers decide what gets tuned.
 - Made in Unity 6.
@@ -144,4 +193,4 @@ What you unlock is remembered on your own computer, separately for the browser a
 ## Inspired by Brotato
 
 Broc & Load was inspired by Brotato, a game we love. It uses none of Brotato's code, art or sound:
-every line of code, every picture and every sound here was made for this game.
+every line of code, every picture and every sound effect here was made for this game.
