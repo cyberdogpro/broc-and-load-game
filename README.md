@@ -8,7 +8,8 @@ Twenty waves. One table. No mercy.
 ## [▶ Play it in your browser](https://cyberdogpro.github.io/broc-and-load-game/) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
 
 Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
-and press START. This is version 0.19.
+and press START. On Windows the [launcher](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoadLauncher.exe) installs the game and keeps it up to date.
+This is version 0.19.
 
 ![The title screen in the Everyday look: the game's name in painted letters, a crowd of fresh heroes in the middle of the counter, junk food all round them and three bosses above](images/title.jpg)
 
@@ -240,9 +241,14 @@ screen switches between them. The rules are the same.
 
 - **In a browser:** [open the game](https://cyberdogpro.github.io/broc-and-load-game/) on a computer,
   a phone or a tablet. It is about 39 MB, most of it music. Hold a phone sideways.
-- **On Windows:** [download the zip](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
-  (about 65 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may say it "protected your PC",
-  as it does for any new program it has not seen before: choose **More info**, then **Run anyway**.
+- **On Windows, with the launcher:** download [BrocAndLoadLauncher.exe](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoadLauncher.exe)
+  (one small file, under 1 MB), run it and press **Install**. It fetches the game, keeps it up to date
+  from then on, and shows what changed in each version. Windows may say it "protected your PC", as it
+  does for any new program it has not seen before: choose **More info**, then **Run anyway**. A browser
+  may ask in the same way before it keeps the file.
+- **On Windows, without it:** [download the zip](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
+  (about 65 MB), unzip it anywhere, and run `BrocAndLoad.exe`. Windows may ask the same question.
+  For a newer version, download the zip again.
 
 What you unlock is remembered on your own computer, separately for the browser and the Windows version.
 
