@@ -8,9 +8,9 @@ Twenty waves. One table. No mercy.
 ## [▶ Play it in your browser](https://cyberdogpro.github.io/broc-and-load-game/) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoad-Windows.zip)
 
 Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
-and press START. This is version 0.12, the Holiday Special.
+and press START. This is version 0.19.
 
-![The title screen: the game's name in painted letters with snow on them, twenty-one fresh heroes on a wooden table, three junk food bosses above](images/title.jpg)
+![The title screen in the Everyday look: the game's name in painted letters, a crowd of fresh heroes in the middle of the counter, junk food all round them and three bosses above](images/title.jpg)
 
 ## The idea
 
@@ -27,17 +27,30 @@ table is a mess. Then a cloth is drawn across it, and the market opens.
 
 Between waves you build a plate. Everything on sale has a label, set out like the one on the back of a jar:
 
-- **28 weapons** in seven food groups (Seed, Cutlery, Spicy, Garden and more). Carry several of one
-  group and the group pays you for it. Two of the same weapon combine into a better one. Some simply
-  hit. Others have a way about them: a Banana-rang that comes back, a Rolling Pin that shoves, a
-  Mortar and Pestle that drops on the furthest one from across the table.
-- **62 foods**, each a buff with a price. Rice Cake: faster hands, longer reach, less armor. "Tastes
-  like packing foam." Some foods combine into something better than either.
+- **62 weapons** in fourteen food groups (Seed, Cutlery, Spicy, Garden, Dairy, Noodle, Frozen and more).
+  Carry several of one group and the group pays you for it. Two of the same weapon combine into a
+  better one. Some simply hit. Others have a way about them: a Banana-rang that comes back, a Rolling
+  Pin that shoves, a Garden Fork that swings wide, a Mortar and Pestle that drops on the furthest one
+  from across the table.
+- **170 foods**, each a buff with a price. Rice Cake: faster hands, longer reach, less armor. "Tastes
+  like packing foam."
+- **Diets and recipes.** Every food belongs to one of fifteen families, and three, five or eight of a
+  family in the pantry pay a bonus. There are 42 recipes as well: have every ingredient and the recipe
+  is made. A page lists them all, with what you have lit and what you still need to find.
+- **22 helpers** that come with some foods: plants that shoot, garden gadgets, traps, and pets that
+  go after the junk food themselves.
 - A choice of four **servings** at every level-up (there are 16 kinds), and a Farm Box now and then.
+- **Stats that say what they do.** Vitality, Armor, Dodge, Cardio, Spice and eleven more on the first
+  list, and 24 on a second list for the finer points.
 - Seeds are your money and your experience at once, so you have to go and get them.
 - Anything you no longer want can be sold back, weapon or food.
 
-![The Winter Market: four labels to choose from, the hero's weapons, a pantry of sixty foods, and every stat down the side](images/market.jpg)
+![The market: four labels to choose from, a pantry of 171 foods with its Diets and Recipes tabs, and every stat down the side](images/market.jpg)
+
+<p>
+  <img src="images/recipes.jpg" width="49%" alt="The recipes page: 42 recipes, each with what it gives and its ingredients, green for the ones in the pantry and white for the ones still to find">
+  <img src="images/diets.jpg" width="49%" alt="The diets page: fifteen families of food, the foods of each as pictures, and what three, five and eight of a family give">
+</p>
 
 ## Who is at the table
 
@@ -64,18 +77,49 @@ Between waves you build a plate. Everything on sale has a label, set out like th
 | **Big Dill** | Kind of a big dill | He knows. He has always known. |
 | **Kelp Wanted** | Drifter | Drifted in on the tide. Nobody asked where from. |
 | **The Phoenix Claw** | Gets back up | Steamed. Braised. Still standing. |
+| **The Codfather** | Has people | He does not fight. He has people for that. |
+| **Olive Twist** | Asks for more | Please. May I have some more. |
+| **The Rhubarbarian** | Sees red | He has one idea. It has always worked. |
+| **Squash Buckler** | Riposte | Miss him once. That is all he asks. |
+| **Cherry Bomb** | Everything bursts | Short fuse. Shorter temper. |
+| **Tofu Fighter** | Takes on the flavour | Tastes of whatever you put him with. Hits like it too. |
+| **Earl Grey** | Tea time | Everything stops for tea. Everything. |
+| **Iceberg** | Cold to be near | Nine tenths of him is none of your business. |
+| **Lemon Aid** | Field medic | This will sting. It is meant to. |
+| **The Fun Guy** | Grows on you | He is a fun guy. Ask him. He will tell you. |
+| **Wok Star** | Tosses it back | Loud. Hot. Never stops moving. |
+| **Corn on the Cop** | The long arm | You have the right to remain still. |
+| **The Big Cheese** | In charge | He did not get here by being mild. |
+| **Upper Crust** | Only the best | One simply does not eat that. |
+| **Breadwinner** | Brings it home | Somebody has to. |
+| **Peas Keeper** | Keeps the peace | Nobody move. Nobody gets hurt. Yet. |
+| **Ginger Ninja** | Unseen | You will not see him. You will taste him. |
+| **Miso Hungry** | Always eating | He could eat. |
+| **The Flightless Kiwi** | Runs | The wings are for show. |
+| **Coco Nut** | Hard to crack | Knock all you like. |
+| **The Sage** | Knows better | He has seen this recipe before. |
+| **Lettuce Pray** | Has faith | Somebody up there likes salad. |
+| **Chick Pea** | Something hatches | Nobody knows what she will be when she grows up. |
+| **Bean Counter** | Counts every bean | It all adds up. He checked. |
+| **Couch Potato** | Does not get up | He will fight. From here. |
+| **Raging Bell** | One-two | Saved by the bell. They are not. |
+| **Chili Con Carnage** | The more the merrier | Serves forty. Nobody finishes. |
+| **Aubergenie** | Grants a wish | Three wishes was the other fellow. You get one. |
+| **Clove Helsing** | Hunts the big ones | He has a stake in this. |
 
 Good and evil go by the name, not the nutrition label. Angel Food Cake is a hero. A Deviled Egg is not.
 
-Each of the last thirteen does one thing nobody else can. Hard-Boiled's shell takes the first hit of
-every wave. Junk food weeps just for standing near the Lady of Shallot. The Grapes of Wrath hit
-harder the more they are hurt, Father Thyme the longer a wave goes on. DJ Beet drops a shockwave
-every four seconds. Whatever touches the Prickly Pear regrets it. Fresh Mint is paid interest.
-The Ramen Ronin spills hot broth behind as she runs. Kimchi the Elder gets stronger with every wave
-survived. Nothing on the floor sticks to Big Dill. Whatever reaches Kelp Wanted is answered with a
-wave. And once a run, instead of going down, the Phoenix Claw rises again in a ring of fire.
+There are fifty. A new player starts with a few of them, and the rest are opened by playing: each
+has a goal of its own, and the hero screen says what it is.
 
-![Who is at the table: Broccoli Ranger on WASD, Avo-Sumo on the arrow keys, Angel Food Cake on a gamepad](images/team.jpg)
+Most of them do one thing nobody else can. Hard-Boiled's shell takes the first hit of every wave.
+Junk food weeps just for standing near the Lady of Shallot. The Grapes of Wrath hit harder the more
+they are hurt, Father Thyme the longer a wave goes on. DJ Beet drops a shockwave every four seconds.
+Whatever touches the Prickly Pear regrets it. Fresh Mint is paid interest. The Ramen Ronin spills hot
+broth behind as she runs. Kimchi the Elder gets stronger with every wave survived. And once a run,
+instead of going down, the Phoenix Claw rises again in a ring of fire.
+
+![Choose your heroes: a grid of all fifty, three players each with a cursor of their own on it and a panel at the side, and six heats along the bottom](images/team.jpg)
 
 ## What you are up against
 
@@ -92,7 +136,7 @@ distance and lobs marshmallows. And some that are harder to explain:
 - **Guava** swells, spits a fan of hard seeds, and falls in half when you finish it. Both halves keep coming.
 
 Then there are the big ones. Any of seven mini-bosses can turn up on the way, and one of three bosses
-waits on wave 20. On the hottest setting, two of them. Each one arrives with a title card.
+waits on wave 20. On Spicy, two of them; on the hottest heat, all three. Each one arrives with a title card.
 
 | | Who | What it does |
 |---|---|---|
@@ -107,7 +151,7 @@ waits on wave 20. On the hottest setting, two of them. Each one arrives with a t
 | Boss | **Devil's Food Cake** | Pipes molten ganache that stays hot, and calls a Cake Walk: find a plate |
 | Boss | **The Sinnamon Roll** | Spirals in leaving icing, unrolls into a whip, lets out its seven sins |
 
-![The cast: twenty-one heroes, and the big ones in their everyday and holiday looks](images/cast.jpg)
+![Part of the cast: the first twenty-one heroes, and the big ones in their everyday and holiday looks](images/cast.jpg)
 
 ![A title card across the screen: the Sinnamon Roll's picture, its name and its line, "Mind the icing."](images/card.jpg)
 
@@ -119,12 +163,14 @@ waits on wave 20. On the hottest setting, two of them. Each one arrives with a t
 
 - **The bill.** Every run ends with an itemised bill: what each weapon did, what you took off the
   table, what it cost you. One button saves it as a picture to send to somebody.
+- **Play the wave again.** Lose, and the wave can be retried with everything you walked in with.
 - **Keep eating.** Win, and the run can go on past wave 20: harder every wave, a boss every fifth,
   until nobody is standing.
 - **Today's special.** One run a day that is the same for everybody: the same hero, the same weapon,
   the same market. Compare bills.
 - **The cookbook.** Everything you have met, with its picture and its line. What you have not met
   is a shadow.
+- **Goals.** Seventy-two of them. Most open a hero, and a win on one heat opens the next.
 
 ![The end of a run: the verdict on the left, the itemised bill on the right](images/bill.jpg)
 
@@ -135,6 +181,8 @@ waits on wave 20. On the hottest setting, two of them. Each one arrives with a t
 | Move | WASD or the arrow keys | Left stick or d-pad | Put a thumb down anywhere and drag it |
 | Attack | Your weapons do that | Your weapons do that | Your weapons do that |
 | Choose | The mouse, or Space / Enter | A | Tap |
+| Go back | Backspace | B | The BACK button |
+| The other list or tab | Tab | Y | Tap it |
 | Pause | Esc | Start | The II button |
 
 <p>
@@ -148,9 +196,12 @@ the rest. The button that takes you onward is always in reach.
 ## Playing together
 
 Up to four heroes share one screen, in the browser too. One takes WASD, one the arrow keys, and the
-rest plug in gamepads (press A on one to join). Every seed picked up pays all of you, you take turns at
-the market, and anyone who goes down is back for the next wave. At the market you can hand a weapon
-or a food to a teammate who needs it more. By touch, one screen is a game for one.
+rest plug in gamepads (press A on one to join). On the hero screen everybody has a cursor of their own
+on the grid of heroes, and a panel that shows whoever it is on. Every seed picked up pays all of you,
+and anyone who goes down is back for the next wave. Between waves everybody shops at the same time,
+each in a column of their own with their own controls, and the next wave starts when all are ready.
+At the market you can hand a weapon or a food to a teammate who needs it more. By touch, one screen
+is a game for one.
 
 **Or play online.** Choose ONLINE on the title screen. One of you opens a table and is given a short
 join code; the others type it in, wherever they are. Up to four heroes, one on each computer or phone,
@@ -175,6 +226,11 @@ and your device remembers.
 | **Mild** | The junk food as written. One mini-boss on the way, going easy on you. |
 | **Medium** | Tougher junk food. Two waves on the way bring a mini-boss or a horde. |
 | **Spicy** | Much tougher. Three such waves, and two bosses at the end. You asked. |
+| **Fiery** | Spicy, and then some: tougher and quicker again, and now and then one of them comes SUPERSIZED. |
+| **Scorching** | Fiery, and worse: more of them supersized, and every mini-boss brings a horde with it. |
+| **Reaper** | Everything above, harder still, and all three bosses at once at the end. Nobody asked for this. |
+
+The three hottest are locked at first: a win on one heat opens the next.
 
 There are two looks as well: the **Holiday Special** (gingerbread, candy canes, a wooden table under
 string lights) and **Everyday** (nuggets, fries, a kitchen counter). The "Look" button on the title
@@ -193,11 +249,11 @@ What you unlock is remembered on your own computer, separately for the browser a
 ## Under the hood
 
 - **No picture files.** Every character, food and icon, the title and the buttons are painted by
-  code from simple shapes when the game starts, and all 49 sound effects are worked out from sine
-  waves and hiss. The music is recorded: fourteen pieces by Joel Steudler, used under licence. The
-  two typefaces are Lilita One and Barlow, under the SIL Open Font License.
-- **The difficulty is measured, not guessed.** After each round of changes, bots play close to ninety
-  full runs across every heat, alone and in co-op, and the numbers decide what gets tuned.
+  code from simple shapes when the game starts, and the sound effects are worked out from sine
+  waves and hiss. The music is recorded: pieces by Joel Steudler, used under licence. The two
+  typefaces are Lilita One and Barlow, under the SIL Open Font License.
+- **The difficulty is measured, not guessed.** Bots play full runs across the heats, alone and in
+  co-op, and the numbers decide what gets tuned.
 - **Online play is the host's game, mirrored.** Only the host runs the rules. Every picture it puts on
   the table is painted again on the other screens, and anything that moves is sent as "here, heading
   that way" and corrected only when it strays. A full table at its worst costs each guest about 9 KB
@@ -206,13 +262,15 @@ What you unlock is remembered on your own computer, separately for the browser a
 
 ## It is an early version
 
-- Gamepads are in, but no real one has been plugged in yet. If yours misbehaves, that is why.
-- Touch controls are new. They were tested with a pretend phone, not yet on a real one.
-- Online play is new. It was tested with several copies of the game on one PC, through the join-code
-  service and over a line made slow and lossy on purpose, and not yet between real homes.
+- Two gamepads at one screen have been played for real. Three and four at one screen, and the newest
+  screens, have so far been played only by the game's own tests with pretend gamepads.
+- Touch controls were tested with a pretend phone, not yet on a real one.
+- Online play was tested with several copies of the game on one PC, through the join-code service and
+  over a line made slow and lossy on purpose, and not yet between real homes.
 - In a browser a join code has to be typed (pasting does not work yet), and whoever opens a table from
   a browser has to keep the game's tab in front: a browser stops a tab it cannot see.
-- The balance has been tuned by bots more than by people. Mild should be welcoming and Spicy should not.
+- The balance has been tuned by bots more than by people. Mild should be welcoming and Spicy should
+  not, and the three hottest heats have hardly been played by a person at all.
 
 ## Inspired by Brotato
 
