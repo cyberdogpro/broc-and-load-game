@@ -9,7 +9,7 @@ Twenty waves. One table. No mercy.
 
 Free. The browser version needs nothing installed: open the link on a computer, a phone or a tablet
 and press START. On Windows the [launcher](https://github.com/cyberdogpro/broc-and-load-game/releases/latest/download/BrocAndLoadLauncher.exe) installs the game and keeps it up to date.
-This is version 0.19.
+This is version 0.21.
 
 ![The title screen in the Everyday look: the game's name in painted letters, a crowd of fresh heroes in the middle of the counter, junk food all round them and three bosses above](images/title.jpg)
 
@@ -165,6 +165,9 @@ waits on wave 20. On Spicy, two of them; on the hottest heat, all three. Each on
 - **The bill.** Every run ends with an itemised bill: what each weapon did, what you took off the
   table, what it cost you. One button saves it as a picture to send to somebody.
 - **Play the wave again.** Lose, and the wave can be retried with everything you walked in with.
+- **Leave, and come back.** A run you leave part way is kept. CONTINUE RUN on the title screen picks
+  it up at the start of the wave you were in, or at the market with everything you had bought. That
+  goes for a run on one screen, alone or together; not for today's special or an online table.
 - **Keep eating.** Win, and the run can go on past wave 20: harder every wave, a boss every fifth,
   until nobody is standing.
 - **Today's special.** One run a day that is the same for everybody: the same hero, the same weapon,
@@ -191,6 +194,9 @@ waits on wave 20. On Spicy, two of them; on the hottest heat, all three. Each on
   <img src="images/touch-market.jpg" width="49%" alt="The market on a phone: the four offers shown large, with the seeds and NEXT WAVE along the top">
 </p>
 
+On the menus a glowing ring shows which button your keys or your gamepad are on, and the button
+lights up. At a shared screen everybody's ring is in their own colour.
+
 On a phone the menus are shown large, starting on the part that matters, and you drag them to see
 the rest. The button that takes you onward is always in reach.
 
@@ -201,7 +207,8 @@ rest plug in gamepads (press A on one to join). On the hero screen everybody has
 on the grid of heroes, and a panel that shows whoever it is on. Every seed picked up pays all of you,
 and anyone who goes down is back for the next wave. Between waves everybody shops at the same time,
 each in a column of their own with their own controls, and the next wave starts when all are ready.
-At the market you can hand a weapon or a food to a teammate who needs it more. By touch, one screen
+At the market you can hand a weapon or a food to a teammate who needs it more. The pause screen
+shows whose controls are whose, and a press changes them. By touch, one screen
 is a game for one.
 
 **Or play online.** Choose ONLINE on the title screen. One of you opens a table and is given a short
@@ -251,6 +258,7 @@ screen switches between them. The rules are the same.
   For a newer version, download the zip again.
 
 What you unlock is remembered on your own computer, separately for the browser and the Windows version.
+So is a run you have left part way.
 
 ## Under the hood
 
